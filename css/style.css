@@ -1,3 +1,6 @@
+*{
+  font-family: 'Inter', sans-serif;
+}
 :root {
   --font-sans: "Montserrat", "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Merriweather", ui-serif, Georgia, serif;
@@ -236,7 +239,7 @@ textarea {
   min-width: 2.6rem;
   padding: 0.18rem 0.45rem;
   border-radius: 4px;
-  background: var(--color-brand-orange);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   color: #fff;
   font-size: 10px;
   font-weight: 700;
@@ -245,8 +248,8 @@ textarea {
 .topbar__pill {
   padding: 0.48rem 0.95rem;
   border-radius: 4px;
-  background: var(--color-brand-orange);
-  color: #fff;
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
+  color: #FFFFFF;
   font-weight: 700;
 }
 
@@ -378,8 +381,8 @@ textarea {
   min-height: 48px;
   padding: 0 32px;
   border-radius: 999px;
-  background: #ed2024;
-  color: #fff;
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
+  color: #FFFFFF;
   font-size: 14px;
   font-weight: 700;
   white-space: nowrap;
@@ -389,7 +392,7 @@ textarea {
 .button--nav:hover,
 .button--nav:focus-visible {
   color: #fff;
-  background: var(--color-brand-orange-dark);
+  /* background: var(--color-brand-orange-dark); */
   box-shadow: 0 14px 26px rgba(237, 32, 36, 0.26);
 }
 
@@ -535,7 +538,7 @@ textarea {
   font-size: clamp(3.75rem, 5vw, 5rem);
   font-weight: 700;
   line-height: 1;
-  color: var(--color-brand-orange);
+  color: #564024eb;
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.08));
   animation: heroHeadlineIn 0.8s 0.2s both ease-out;
 }
@@ -583,7 +586,7 @@ textarea {
 
 .button--hero-secondary:hover,
 .button--hero-secondary:focus-visible {
-  background: var(--color-brand-orange);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   border-color: var(--color-brand-orange);
   color: #fff;
   box-shadow: 0 18px 30px rgba(238, 41, 49, 0.2);
@@ -881,7 +884,7 @@ textarea {
 
 .stat-chip__unit {
   padding-bottom: 2px;
-  color: var(--color-brand-orange);
+  color: rgba(112, 35, 35, 0.914);
   font-size: 14px;
   font-weight: 700;
 }
@@ -970,7 +973,7 @@ textarea {
 
 .eyebrow {
   margin: 0 0 0.8rem;
-  color: var(--color-brand-orange);
+  color: rgba(153, 42, 42, 0.886);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -1210,7 +1213,7 @@ textarea {
 }
 
 .about-badge strong {
-  color: var(--color-brand-orange);
+  color: rgba(135, 35, 35, 0.918);
   font-size: 64px;
   line-height: 1;
   font-weight: 900;
@@ -1328,7 +1331,7 @@ textarea {
 }
 
 .section-heading--pricing .eyebrow {
-  color: var(--color-brand-orange);
+  color: rgb(159, 117, 62);
 }
 
 .section-heading--pricing h2 {
@@ -1395,7 +1398,7 @@ textarea {
 
 .plan-card--featured,
 .plan-card.is-active {
-  background: linear-gradient(180deg, var(--color-brand-orange), #f3212c);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   border-color: rgba(243, 33, 44, 0.95);
   box-shadow: 0 22px 56px rgba(238, 41, 49, 0.3);
   animation-name: planCardWaveFeatured;
@@ -1403,7 +1406,7 @@ textarea {
 }
 
 .plan-card:not(.plan-card--featured):not(.is-active):hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   border-color: rgba(255, 255, 255, 0.16);
   box-shadow: 0 16px 36px rgba(255, 255, 255, 0.08);
   animation-play-state: paused;
@@ -1411,7 +1414,7 @@ textarea {
 }
 
 .plan-card--featured:not(.is-active):hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   border-color: rgba(255, 255, 255, 0.16);
   box-shadow: 0 16px 36px rgba(255, 255, 255, 0.08);
   animation-play-state: paused;
@@ -1600,7 +1603,7 @@ textarea {
   margin: 0 auto;
   padding: 1.75rem 2rem 1.9rem;
   border-radius: 32px;
-  background: linear-gradient(180deg, #eb252d, #e92930);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   overflow: hidden;
 }
 
@@ -1705,7 +1708,7 @@ textarea {
   flex-direction: column;
   justify-content: center;
   overflow: hidden;
-  background: linear-gradient(135deg, var(--color-brand-orange), var(--color-brand-orange-dark));
+    background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   color: #fff;
 }
 
@@ -2030,7 +2033,7 @@ textarea:focus {
 .footer-brand__subtitle {
   display: block;
   margin: 0;
-  color: var(--color-brand-orange);
+  color: rgba(154, 139, 55, 0.907);
   font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2330,7 +2333,7 @@ textarea:focus {
 
 .inner-hero__content h1 {
   margin: 0 0 1.2rem;
-  color: var(--color-brand-orange);
+  color: rgba(140, 42, 42, 0.919);
   font-family: var(--font-serif);
   font-size: 72px;
   line-height: 0.98;
@@ -2756,7 +2759,7 @@ textarea:focus {
 }
 
 .reason-card h3 {
-  color: var(--color-brand-orange);
+  color: rgba(141, 40, 40, 0.889);
   transition: color 0.3s ease;
 }
 
@@ -2766,7 +2769,7 @@ textarea:focus {
 
 .reason-card:hover h3,
 .reason-card:focus-within h3 {
-  color: var(--color-brand-orange);
+  color: red;
 }
 
 .detail-cta {
@@ -2777,7 +2780,7 @@ textarea:focus {
 .detail-cta__panel {
   padding: 3rem 3.2rem;
   text-align: center;
-  background: linear-gradient(180deg, #eb252d, #e92930);
+  background: linear-gradient(135deg, #7F1D1D, #B91C1C);
   color: #fff;
 }
 
